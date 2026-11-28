@@ -1,7 +1,7 @@
 ---
 author: Islam Muhammad
 title: "Do we still need UI/UX?"
-description: AI assistants can now act inside apps. My take on which screens fade, which stay, and the evidence we have today.
+description: Apps will stay, and I think you will open them less. My take on UI/UX in the AI era, judged against the evidence we have today.
 pubDatetime: 2026-11-28T06:00:00Z
 tags:
   - ai
@@ -11,13 +11,15 @@ draft: true
 ogImage: https://images.unsplash.com/photo-1716113837779-dc9196cd7f5d?auto=format&fit=crop&w=1200&h=630&q=80
 ---
 
+This article is one of a series about where I think AI takes us. The series may be short or long, and I don't know yet how many articles it will have. I want it to cover at least the things we touch every day, starting with the screens in our hands.
+
 A user interface (UI) exists so you can reach a service or a database without talking to it directly. A booking screen is a friendly face for a "create this record" request. User experience (UX) is the work of making that trip short and clear.
 
 Now you can tell an assistant what you want, and it can send the request for you. So do we still need all those screens?
 
 This question came up during one of my company weeks, where we had discussions and debates. One of those debates asked if we still need UI/UX. This article is not a summary of that session, and it does not come directly from it. What you read here is my own thinking after coming back to the question.
 
-This is my own take, and I hold it to one rule. If I expect something in the future and I can point to evidence for it today, it will most likely happen. If I can't point to any, it stays a guess. Under each claim you will find what exists now, and where the proof is thin. It is also the first of several articles about where I think we go from here, one idea at a time.
+This is my own take, so here it is from the start: **apps will still exist, and you will open them less and less.** That does not mean we can stop improving UI/UX. The screens you do open still have to be good, and some of them have a harder job than before.
 
 ![A hand pointing at a blank smartphone screen](https://images.unsplash.com/photo-1716113837779-dc9196cd7f5d?auto=format&fit=crop&w=1400&q=80)
 
@@ -25,9 +27,93 @@ This is my own take, and I hold it to one rule. If I expect something in the fut
 
 ## Table of contents
 
+## How sure can anyone be?
+
+Nobody I can point to knows how this ends, including people who lead AI companies. Dario Amodei, the CEO of Anthropic, [wrote in October 2024](https://darioamodei.com/essay/machines-of-loving-grace) that "no one can know the future with any certainty or precision", and that what he describes there is going to consist of guesses. In [January 2026](https://darioamodei.com/essay/the-adolescence-of-technology) he made the point again, and added that we still have to plan as best we can.
+
+Sam Altman, the CEO of OpenAI, wrote in [Reflections](https://blog.samaltman.com/reflections) that there is "still so much we don't know". In [The Gentle Singularity](https://blog.samaltman.com/the-gentle-singularity) he wrote that it is hard to even imagine what we will have discovered by 2035.
+
+Both still make big predictions, and I will make mine. We need an honest way to weigh them.
+
+## How will I judge each claim?
+
+An old story helps. In December 1900, John Elfreth Watkins Jr. published ["What May Happen in the Next Hundred Years"](https://openculture.com/2013/12/ladies-home-journal-publishes-28-predictions.html) in the Ladies' Home Journal, after asking experts of his time. One line says: ["Wireless telephone and telegraph circuits will span the world."](https://www.saturdayeveningpost.com/2011/12/predictor)
+
+<svg viewBox="0 0 420 372" role="img" aria-labelledby="people-title" style="width:100%;height:auto;max-width:520px;display:block;margin:2rem auto;">
+<title id="people-title">An illustration of three people in 1900 and what they imagine for the year 2000: people talking with no wires, which happened; the letters C, X and Q removed from English, which did not happen; and tubes delivering packages, which did not take over</title>
+<text x="210" y="18" text-anchor="middle" style="fill:rgb(var(--color-text-base));font-size:15px;font-weight:700">1900: imagining the year 2000</text>
+<rect x="8" y="34" width="128" height="118" rx="36" style="fill:rgb(var(--color-accent));fill-opacity:0.12;stroke:rgb(var(--color-text-base));stroke-width:1.5"/>
+<circle cx="68" cy="164" r="7" style="fill:rgb(var(--color-accent));fill-opacity:0.12;stroke:rgb(var(--color-text-base));stroke-width:1.5"/>
+<circle cx="74" cy="181" r="4.5" style="fill:rgb(var(--color-accent));fill-opacity:0.12;stroke:rgb(var(--color-text-base));stroke-width:1.5"/>
+<path d="M28 312 C28 262 48 250 72 250 C96 250 116 262 116 312 Z" style="fill:rgb(var(--color-accent));fill-opacity:0.24;stroke:rgb(var(--color-text-base));stroke-width:2;stroke-linejoin:round"/>
+<circle cx="72" cy="222" r="26" style="fill:rgb(var(--color-card));stroke:rgb(var(--color-text-base));stroke-width:2"/>
+<circle cx="63" cy="219" r="2.5" style="fill:rgb(var(--color-text-base))"/><circle cx="81" cy="219" r="2.5" style="fill:rgb(var(--color-text-base))"/>
+<rect x="146" y="34" width="128" height="118" rx="36" style="fill:rgb(var(--color-accent));fill-opacity:0.12;stroke:rgb(var(--color-text-base));stroke-width:1.5"/>
+<circle cx="206" cy="164" r="7" style="fill:rgb(var(--color-accent));fill-opacity:0.12;stroke:rgb(var(--color-text-base));stroke-width:1.5"/>
+<circle cx="212" cy="181" r="4.5" style="fill:rgb(var(--color-accent));fill-opacity:0.12;stroke:rgb(var(--color-text-base));stroke-width:1.5"/>
+<path d="M166 312 C166 262 186 250 210 250 C234 250 254 262 254 312 Z" style="fill:rgb(var(--color-accent));fill-opacity:0.24;stroke:rgb(var(--color-text-base));stroke-width:2;stroke-linejoin:round"/>
+<circle cx="210" cy="222" r="26" style="fill:rgb(var(--color-card));stroke:rgb(var(--color-text-base));stroke-width:2"/>
+<circle cx="201" cy="219" r="2.5" style="fill:rgb(var(--color-text-base))"/><circle cx="219" cy="219" r="2.5" style="fill:rgb(var(--color-text-base))"/>
+<rect x="284" y="34" width="128" height="118" rx="36" style="fill:rgb(var(--color-accent));fill-opacity:0.12;stroke:rgb(var(--color-text-base));stroke-width:1.5"/>
+<circle cx="344" cy="164" r="7" style="fill:rgb(var(--color-accent));fill-opacity:0.12;stroke:rgb(var(--color-text-base));stroke-width:1.5"/>
+<circle cx="350" cy="181" r="4.5" style="fill:rgb(var(--color-accent));fill-opacity:0.12;stroke:rgb(var(--color-text-base));stroke-width:1.5"/>
+<path d="M304 312 C304 262 324 250 348 250 C372 250 392 262 392 312 Z" style="fill:rgb(var(--color-accent));fill-opacity:0.24;stroke:rgb(var(--color-text-base));stroke-width:2;stroke-linejoin:round"/>
+<circle cx="348" cy="222" r="26" style="fill:rgb(var(--color-card));stroke:rgb(var(--color-text-base));stroke-width:2"/>
+<circle cx="339" cy="219" r="2.5" style="fill:rgb(var(--color-text-base))"/><circle cx="357" cy="219" r="2.5" style="fill:rgb(var(--color-text-base))"/>
+<path d="M45 203 L99 203 M55 203 L55 188 L89 188 L89 203" style="fill:none;stroke:rgb(var(--color-text-base));stroke-width:2;stroke-linecap:round;stroke-linejoin:round"/><path d="M60 234 Q66 228 72 233 Q78 228 84 234" style="fill:none;stroke:rgb(var(--color-text-base));stroke-width:2;stroke-linecap:round;stroke-linejoin:round"/><path d="M72 250 L64 268 M72 250 L80 268" style="fill:none;stroke:rgb(var(--color-text-base));stroke-width:2;stroke-linecap:round;stroke-linejoin:round"/>
+<circle cx="210" cy="191" r="11" style="fill:rgb(var(--color-text-base));fill-opacity:0.3;stroke:rgb(var(--color-text-base));stroke-width:2"/><path d="M185 217 C188 190 232 190 235 217" style="fill:none;stroke:rgb(var(--color-text-base));stroke-width:2;stroke-linecap:round;stroke-linejoin:round"/><path d="M201 233 Q210 239 219 233" style="fill:none;stroke:rgb(var(--color-text-base));stroke-width:2;stroke-linecap:round;stroke-linejoin:round"/><path d="M196 253 Q210 270 224 253" style="fill:none;stroke:rgb(var(--color-text-base));stroke-width:2;stroke-linecap:round;stroke-linejoin:round"/>
+<path d="M318 204 L378 204 M326 204 C326 182 370 182 370 204" style="fill:none;stroke:rgb(var(--color-text-base));stroke-width:2;stroke-linecap:round;stroke-linejoin:round"/><circle cx="339" cy="219" r="7" style="fill:none;stroke:rgb(var(--color-text-base));stroke-width:2;stroke-linecap:round;stroke-linejoin:round"/><circle cx="357" cy="219" r="7" style="fill:none;stroke:rgb(var(--color-text-base));stroke-width:2;stroke-linecap:round;stroke-linejoin:round"/><path d="M346 219 L350 219 M340 236 L356 236" style="fill:none;stroke:rgb(var(--color-text-base));stroke-width:2;stroke-linecap:round;stroke-linejoin:round"/><path d="M338 258 L348 266 L358 258" style="fill:none;stroke:rgb(var(--color-text-base));stroke-width:2;stroke-linecap:round;stroke-linejoin:round"/>
+<circle cx="36" cy="82" r="9" style="fill:none;stroke:rgb(var(--color-text-base));stroke-width:2;stroke-linecap:round;stroke-linejoin:round"/><path d="M22 112 C22 90 50 90 50 112" style="fill:none;stroke:rgb(var(--color-text-base));stroke-width:2;stroke-linecap:round;stroke-linejoin:round"/>
+<circle cx="108" cy="82" r="9" style="fill:none;stroke:rgb(var(--color-text-base));stroke-width:2;stroke-linecap:round;stroke-linejoin:round"/><path d="M94 112 C94 90 122 90 122 112" style="fill:none;stroke:rgb(var(--color-text-base));stroke-width:2;stroke-linecap:round;stroke-linejoin:round"/>
+<path d="M54 74 Q62 84 54 94 M61 68 Q74 84 61 100 M90 74 Q82 84 90 94 M83 68 Q70 84 83 100" style="fill:none;stroke:rgb(var(--color-accent));stroke-width:3;stroke-linecap:round;stroke-linejoin:round"/>
+<text x="72" y="137" text-anchor="middle" style="fill:rgb(var(--color-text-base));font-size:14px;font-weight:400">No wires</text>
+<text x="210" y="103" text-anchor="middle" style="fill:rgb(var(--color-text-base));font-size:28px;font-weight:700">C X Q</text>
+<path d="M166 108 L254 82" style="fill:none;stroke:rgb(var(--color-accent));stroke-width:3;stroke-linecap:round;stroke-linejoin:round"/>
+<text x="210" y="137" text-anchor="middle" style="fill:rgb(var(--color-text-base));font-size:14px;font-weight:400">Gone</text>
+<path d="M296 76 L400 76 M296 108 L400 108" style="fill:none;stroke:rgb(var(--color-text-base));stroke-width:2;stroke-linecap:round;stroke-linejoin:round"/><ellipse cx="400" cy="92" rx="5" ry="16" style="fill:none;stroke:rgb(var(--color-text-base));stroke-width:2;stroke-linecap:round;stroke-linejoin:round"/>
+<rect x="336" y="81" width="38" height="22" rx="4" style="fill:rgb(var(--color-accent));fill-opacity:0.4;stroke:rgb(var(--color-text-base));stroke-width:2"/><path d="M355 81 L355 103" style="fill:none;stroke:rgb(var(--color-text-base));stroke-width:2;stroke-linecap:round;stroke-linejoin:round"/><path d="M304 84 L326 84 M298 92 L324 92 M304 100 L326 100" style="fill:none;stroke:rgb(var(--color-accent));stroke-width:3;stroke-linecap:round;stroke-linejoin:round"/>
+<text x="348" y="137" text-anchor="middle" style="fill:rgb(var(--color-text-base));font-size:14px;font-weight:400">By tube</text>
+<path d="M12 312 L408 312" style="fill:none;stroke:rgb(var(--color-text-base));stroke-width:2;stroke-linecap:round;stroke-linejoin:round"/>
+<text x="72" y="347" text-anchor="middle" style="fill:rgb(var(--color-text-base));font-size:15px;font-weight:700">Happened</text>
+<text x="210" y="338" text-anchor="middle" style="fill:rgb(var(--color-text-base));font-size:15px;font-weight:700">Did not</text>
+<text x="210" y="358" text-anchor="middle" style="fill:rgb(var(--color-text-base));font-size:15px;font-weight:700">happen</text>
+<text x="348" y="338" text-anchor="middle" style="fill:rgb(var(--color-text-base));font-size:15px;font-weight:700">Did not</text>
+<text x="348" y="358" text-anchor="middle" style="fill:rgb(var(--color-text-base));font-size:15px;font-weight:700">take over</text>
+</svg>
+
+<p style="text-align:center;font-size:0.9em;opacity:0.8">An illustration, not a picture of the people Watkins asked</p>
+
+He had something to build on. Telephones existed, and in 1899 Marconi [sent wireless telegraph signals across the English Channel](https://thecanadianencyclopedia.ca/en/article/guglielmo-marconi). Those were coded signals with no voice, but the two halves of a wireless phone were there. Today you carry one.
+
+The same list has misses:
+
+| Prediction for 2000                                                                     | In 1900                        | Result            |
+| --------------------------------------------------------------------------------------- | ------------------------------ | ----------------- |
+| Wireless telephones                                                                     | Both halves worked             | Happened          |
+| [Tubes deliver packages](https://longnow.org/ideas/100-year-old-predictions-from-1900/) | Tubes carried mail             | Did not take over |
+| [No C, X or Q](https://longnow.org/ideas/100-year-old-predictions-from-1900/)           | Mainly a reason: "unnecessary" | Did not happen    |
+
+The tubes teach the most. New York [started sending mail through pneumatic tubes in 1897](https://en.wikipedia.org/wiki/Pneumatic_tube_mail_in_New_York_City) (capsules pushed by air pressure), so the evidence was real. The system ran into limits: little capacity for growing mail, high costs and competition from cars and trucks. It ended in 1953.
+
+So evidence today is where a claim starts. You also have to ask if the idea is spreading and what stands against it. I use this as my guide:
+
+> **Verdict = what works today + what is spreading − what blocks it**
+
+It is not real math, and you can't put numbers in it. It is three questions I ask in the same order every time. "Spreading" means that more than one company builds it, or that there are signs people keep using it.
+
+| Verdict  | When I use it                                       |
+| -------- | --------------------------------------------------- |
+| Likely   | It works, it spreads, no big blocker                |
+| Partly   | It works and spreads, with a blocker that limits it |
+| Open     | It works somewhere, but I can't show it spreads     |
+| Unlikely | The blocker looks stronger than the push            |
+| Guess    | Nothing works today                                 |
+
+I will use this guide for the claims here and for the ones in later articles. A verdict can change when the evidence changes. Looking back at 1900 is also much easier than judging today, so expect me to get some wrong.
+
 ## What is my prediction?
 
-TL;DR: **the assistant becomes the place where you start.** Apps stay, and their screens show up when you need to check something or look around.
+TL;DR: **apps stay, you open them less, and the assistant becomes the place where you start.** An app's screen shows up when you need to check something or look around.
 
 Take a meeting. Today you open the calendar app, find the day, tap the plus button, fill in a form and save. In the version I expect, you say "book 30 minutes with the design team on Tuesday". The assistant finds a slot and shows you that day's agenda right there, so you can see what the meeting sits next to. You confirm. You open the full calendar app when you want to plan your whole week.
 
@@ -109,9 +195,9 @@ You may have heard it in mobile and web work: a feature more than three clicks a
 
 Why does a myth belong in an article about AI? Because the real problem under it is true: people can't use what they can't find. A text box looks like it solves that, since there is nothing to dig through. It also hides **everything**. A menu at least shows you what the app can do. An empty box asks you to know it already.
 
-## Which screens fade first?
+## Which screens will you open less?
 
-I expect the change to start with three kinds of UI. None of them will disappear overnight.
+I expect the change to start with three kinds of UI. I don't expect these apps to vanish. I expect you to open them less for the jobs below.
 
 ### Single-task apps
 
@@ -250,20 +336,22 @@ I see this as a strong signal. The iPhone matters enormously to Apple, and Apple
 
 ## So, do we still need UI/UX?
 
-Yes. I expect fewer screens for getting small things done, and a bigger job for UX: deciding what you must see, when you must see it, and how you take control back.
+Yes. Apps stay. I expect you to open them less for small jobs, and that leaves a bigger job for UX: deciding what you must see, when you must see it, and how you take control back.
 
-Here is my scorecard. "High" means the thing itself ships or is officially specified. "Medium" means the signs point that way but come with limits. "Low" means I have little proof that it is happening yet.
+Here is my scorecard, using the guide from the start. These verdicts are as of November 2026, and they cover only what I found for this article.
 
-| What I expect                              | Proof today                                   | How sure |
-| ------------------------------------------ | --------------------------------------------- | -------- |
-| Assistants click through unsupported sites | Shipping, but weak on a hard live test        | Medium   |
-| Apps cut steps and menus                   | WhatsApp's 2024 update                        | High     |
-| Screens appear inside assistants           | ChatGPT apps, MCP Apps                        | High     |
-| Apps add doors for assistants              | The four routes above, mostly early           | Medium   |
-| You start with the assistant               | Siri AI beta, "Ask Meta AI"                   | Medium   |
-| Screens stay for checking and exploring    | Checkout step-back, Gemini confirmations      | Medium   |
-| Assistants handle long forms               | Screen automation beta                        | Low      |
-| Single-task apps fade                      | The job works by voice or text, usage unknown | Low      |
+| What I expect                              | What I found                                       | Verdict |
+| ------------------------------------------ | -------------------------------------------------- | ------- |
+| Screens appear inside assistants           | OpenAI and MCP clients support them                | Likely  |
+| Screens stay for checking and exploring    | Chat tools add UI, Gemini asks you to confirm      | Likely  |
+| Apps add support for assistants            | Several routes, mostly early, with limits          | Partly  |
+| Assistants click through unsupported sites | Ships, weak on a hard test, sites may object       | Partly  |
+| Assistants handle long forms               | Products try it, you still take over for key steps | Partly  |
+| You start with the assistant               | Siri AI beta, "Ask Meta AI", no usage proof        | Open    |
+| You open apps less                         | Some jobs work without the app, no usage proof     | Open    |
+| Apps cut steps and menus                   | My one example is WhatsApp                         | Open    |
+
+Look at "You open apps less". It is the heart of my take, and my own guide marks it **Open**. I believe it, but I can't yet show that people are doing it. If I find that evidence, or evidence against it, the verdict changes.
 
 Read the table with one warning. Proof that something **can** happen is weaker than proof that people **choose** it. Most of what I found is the first kind, and a lot of it is a beta or a preview.
 
