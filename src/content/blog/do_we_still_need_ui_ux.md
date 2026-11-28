@@ -19,7 +19,15 @@ Now you can tell an assistant what you want, and it can send the request for you
 
 This question came up during one of my company weeks, where we had discussions and debates. One of those debates asked if we still need UI/UX. This article is not a summary of that session, and it does not come directly from it. What you read here is my own thinking after coming back to the question.
 
-This is my own take, so here it is from the start: **apps will still exist, and you will open them less and less.** That does not mean we can stop improving UI/UX. The screens you do open still have to be good, and some of them have a harder job than before.
+<div style="margin:2rem 0;padding:1rem 1.25rem;border:2px solid rgb(var(--color-accent));border-radius:14px;background:rgba(var(--color-accent),0.12)">
+<p style="margin:0 0 0.4em;font-size:0.75em;font-weight:700;letter-spacing:0.12em;color:rgb(var(--color-accent))">MY TAKE</p>
+<p style="margin:0;font-size:1.05em"><strong>Apps will still exist, and you will open them less and less.</strong> That does not mean we can stop improving UI/UX. The screens you do open still have to be good, and some of them have a harder job than before.</p>
+</div>
+
+<aside aria-label="Disclaimer" style="margin:2rem 0;padding:0.9rem 1.1rem;border:2px dashed rgba(var(--color-text-base),0.5);border-radius:8px;font-size:0.85em">
+<p style="margin:0 0 0.4em;font-size:0.75em;font-weight:700;letter-spacing:0.12em;color:rgb(var(--color-accent))">&#9888; DISCLAIMER</p>
+<p style="margin:0">This is my personal opinion. It does not speak for my employer or for any company named here. Verdicts and product details are as of November 2026, many of these features are betas, and they will change. Product names and company images belong to their owners.</p>
+</aside>
 
 ![A hand pointing at a blank smartphone screen](https://images.unsplash.com/photo-1716113837779-dc9196cd7f5d?auto=format&fit=crop&w=1400&q=80)
 
@@ -29,15 +37,35 @@ This is my own take, so here it is from the start: **apps will still exist, and 
 
 ## How sure can anyone be?
 
-Nobody I can point to knows how this ends, including people who lead AI companies. Dario Amodei, the CEO of Anthropic, [wrote in October 2024](https://darioamodei.com/essay/machines-of-loving-grace) that "no one can know the future with any certainty or precision", and that what he describes there is going to consist of guesses. In [January 2026](https://darioamodei.com/essay/the-adolescence-of-technology) he made the point again, and added that we still have to plan as best we can.
+Nobody I can point to knows how this ends, including people who lead AI companies.
 
-Sam Altman, the CEO of OpenAI, wrote in [Reflections](https://blog.samaltman.com/reflections) that there is "still so much we don't know". In [The Gentle Singularity](https://blog.samaltman.com/the-gentle-singularity) he wrote that it is hard to even imagine what we will have discovered by 2035.
+<figure style="margin:2rem 0;padding:0.5rem 1.25rem 1rem;border-left:6px solid rgb(var(--color-accent));border-radius:0 14px 14px 0;background:rgba(var(--color-card),0.55)">
+<div aria-hidden="true" style="font-family:Georgia,serif;font-size:3.5rem;line-height:1;height:2.2rem;color:rgb(var(--color-accent))">&ldquo;</div>
+<blockquote style="margin:0;padding:0;border:0;opacity:1;color:rgb(var(--color-text-base));font-family:Georgia,serif;font-style:italic;font-size:1.25em;line-height:1.5">No one can know the future with any certainty or precision.</blockquote>
+<figcaption style="margin-top:0.75rem;font-size:0.85em"><strong>Dario Amodei, CEO of Anthropic</strong>, <a href="https://darioamodei.com/essay/machines-of-loving-grace">Machines of Loving Grace, October 2024</a></figcaption>
+</figure>
+
+In the same essay, Amodei says that what it describes is going to consist of guesses. In [January 2026](https://darioamodei.com/essay/the-adolescence-of-technology) Amodei made the point about uncertainty again, and added that we still have to plan as best we can.
+
+<figure style="margin:2rem 0;padding:0.5rem 1.25rem 1rem;border-left:6px solid rgb(var(--color-accent));border-radius:0 14px 14px 0;background:rgba(var(--color-card),0.55)">
+<div aria-hidden="true" style="font-family:Georgia,serif;font-size:3.5rem;line-height:1;height:2.2rem;color:rgb(var(--color-accent))">&ldquo;</div>
+<blockquote style="margin:0;padding:0;border:0;opacity:1;color:rgb(var(--color-text-base));font-family:Georgia,serif;font-style:italic;font-size:1.25em;line-height:1.5">There is still so much to understand, still so much we don&rsquo;t know, and it&rsquo;s still so early.</blockquote>
+<figcaption style="margin-top:0.75rem;font-size:0.85em"><strong>Sam Altman, CEO of OpenAI</strong>, <a href="https://blog.samaltman.com/reflections">Reflections</a></figcaption>
+</figure>
+
+In [The Gentle Singularity](https://blog.samaltman.com/the-gentle-singularity) Altman also wrote that it is hard to even imagine what we will have discovered by 2035.
 
 Both still make big predictions, and I will make mine. We need an honest way to weigh them.
 
 ## How will I judge each claim?
 
-An old story helps. In December 1900, John Elfreth Watkins Jr. published ["What May Happen in the Next Hundred Years"](https://openculture.com/2013/12/ladies-home-journal-publishes-28-predictions.html) in the Ladies' Home Journal, after asking experts of his time. One line says: ["Wireless telephone and telegraph circuits will span the world."](https://www.saturdayeveningpost.com/2011/12/predictor)
+An old story helps. In December 1900, John Elfreth Watkins Jr. published ["What May Happen in the Next Hundred Years"](https://openculture.com/2013/12/ladies-home-journal-publishes-28-predictions.html) in the Ladies' Home Journal, after asking experts of his time.
+
+<figure style="margin:2rem 0;padding:0.5rem 1.25rem 1rem;border-left:6px solid rgb(var(--color-accent));border-radius:0 14px 14px 0;background:rgba(var(--color-card),0.55)">
+<div aria-hidden="true" style="font-family:Georgia,serif;font-size:3.5rem;line-height:1;height:2.2rem;color:rgb(var(--color-accent))">&ldquo;</div>
+<blockquote style="margin:0;padding:0;border:0;opacity:1;color:rgb(var(--color-text-base));font-family:Georgia,serif;font-style:italic;font-size:1.25em;line-height:1.5">Wireless telephone and telegraph circuits will span the world.</blockquote>
+<figcaption style="margin-top:0.75rem;font-size:0.85em"><strong>John Elfreth Watkins Jr., 1900</strong>, <a href="https://www.saturdayeveningpost.com/2011/12/predictor">quoted by The Saturday Evening Post</a></figcaption>
+</figure>
 
 <svg viewBox="0 0 420 372" role="img" aria-labelledby="people-title" style="width:100%;height:auto;max-width:520px;display:block;margin:2rem auto;">
 <title id="people-title">An illustration of three people in 1900 and what they imagine for the year 2000: people talking with no wires, which happened; the letters C, X and Q removed from English, which did not happen; and tubes delivering packages, which did not take over</title>
@@ -97,7 +125,10 @@ The tubes teach the most. New York [started sending mail through pneumatic tubes
 
 So evidence today is where a claim starts. You also have to ask if the idea is spreading and what stands against it. I use this as my guide:
 
-> **Verdict = what works today + what is spreading − what blocks it**
+<div style="margin:2rem 0;padding:1rem 1.25rem;border:2px solid rgb(var(--color-accent));border-radius:14px;background:rgba(var(--color-accent),0.12)">
+<p style="margin:0 0 0.4em;font-size:0.75em;font-weight:700;letter-spacing:0.12em;color:rgb(var(--color-accent))">THE GUIDE</p>
+<p style="margin:0;font-size:1.05em"><strong>Verdict = what works today + what is spreading &minus; what blocks it</strong></p>
+</div>
 
 It is not real math, and you can't put numbers in it. It is three questions I ask in the same order every time. "Spreading" means that more than one company builds it, or that there are signs people keep using it.
 
@@ -362,7 +393,10 @@ If you build apps, here is where I would start:
 3. Keep your screens readable: real labels, clear states and accessible controls help people and agents.
 4. Invest in the screens where people explore and compare. I expect those to matter longer.
 
-> The UI was built so you could reach a service easily. If a sentence reaches it more easily, the sentence wins that job. The screen keeps the jobs where you need your eyes.
+<div style="margin:2rem 0;padding:1rem 1.25rem;border:2px solid rgb(var(--color-accent));border-radius:14px;background:rgba(var(--color-accent),0.12)">
+<p style="margin:0 0 0.4em;font-size:0.75em;font-weight:700;letter-spacing:0.12em;color:rgb(var(--color-accent))">THE TAKEAWAY</p>
+<p style="margin:0;font-size:1.05em">The UI was built so you could reach a service easily. If a sentence reaches it more easily, the sentence wins that job. The screen keeps the jobs where you need your eyes.</p>
+</div>
 
 The next question in this line is closer to home for developers: if an agent writes, runs and debugs code, do we still need an IDE? I will give that one its own article.
 
