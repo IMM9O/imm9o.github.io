@@ -445,7 +445,7 @@ The same list has misses:
 | [Tubes deliver packages](https://longnow.org/ideas/100-year-old-predictions-from-1900/) | Tubes carried mail             | Did not take over |
 | [No C, X or Q](https://longnow.org/ideas/100-year-old-predictions-from-1900/)           | Mainly a reason: "unnecessary" | Did not happen    |
 
-The tubes teach the most. New York [started sending mail through pneumatic tubes in 1897](https://en.wikipedia.org/wiki/Pneumatic_tube_mail_in_New_York_City) (capsules pushed by air pressure), so the evidence was real. The system ran into limits: little capacity for growing mail, high costs and competition from cars and trucks. It ended in 1953.
+The tubes teach the most. New York [started sending mail through pneumatic tubes in 1897](https://en.wikipedia.org/wiki/Pneumatic_tube_mail_in_New_York_City) (capsules pushed by air pressure), so the evidence was real. Working was not enough, because tubes also had to beat the other options. A [history hosted by the US Postal Service](https://about.usps.com/who-we-are/postal-history/pneumatic-tubes.pdf) describes high costs, containers too small for parcels and capacity that did not grow with the mail. Trucks became the better choice, and the system ended in 1953. London had tried [larger tubes for mail and parcels](https://en.wikipedia.org/wiki/London_Pneumatic_Despatch_Company) before 1900, and its Post Office dropped them by 1874 after finding no substantial time savings.
 
 So evidence today is where a claim starts. You also have to ask if the idea is spreading and what stands against it. I use this as my guide:
 
@@ -454,7 +454,7 @@ So evidence today is where a claim starts. You also have to ask if the idea is s
 <p style="margin:0;font-size:1.05em"><strong>Verdict = what works today + what is spreading &minus; what blocks it</strong></p>
 </div>
 
-It is not real math, and you can't put numbers in it. It is three questions I ask in the same order every time. "Spreading" means that more than one company builds it, or that there are signs people keep using it.
+It is not real math, and you can't put numbers in it. It is three questions I ask in the same order every time. "Spreading" means that more than one company builds it, or that there are signs people keep using it. High cost next to the other options, and no room to grow, count as blockers.
 
 | Verdict  | When I use it                                       |
 | -------- | --------------------------------------------------- |
@@ -463,6 +463,8 @@ It is not real math, and you can't put numbers in it. It is three questions I as
 | Open     | It works somewhere, but I can't show it spreads     |
 | Unlikely | The blocker looks stronger than the push            |
 | Guess    | Nothing works today                                 |
+
+**What will happen is different from what I wish would happen.** The verdict answers only the first, and wishing for something is not evidence. When something may happen, I also ask who gains and who pays. It may mostly help, help some and cost others, or be unclear. If the people who pay push back, that is a blocker too.
 
 I will use this guide for the claims here and for the ones in later articles. A verdict can change when the evidence changes. Looking back at 1900 is also much easier than judging today, so expect me to get some wrong.
 
