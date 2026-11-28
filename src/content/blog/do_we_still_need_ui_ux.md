@@ -184,13 +184,24 @@ Each platform is building its own door:
 
 None of this means "done". Apple says third-party apps in this preview reach customers in a few months, and Siri AI is not available in the EU on iPhone and iPad for now. Android asks developers to join a preview before Gemini can use their functions. The direction is the same on all four rows, though.
 
-### What if an app has no AI support?
+### What if an app or website has no AI support?
 
-An assistant is not stuck. A model that can read the screen can tap, click and type the way you do. So it can work in apps that never added AI support.
+An assistant is not stuck. Give it the website or the app, and a model that can read the screen can click, type and scroll through the same steps you would. The site or app does not have to add anything for AI.
+
+This already ships:
+
+- **Websites.** Anthropic made [Claude in Chrome](https://claude.com/resources/articles/claude-in-chrome-generally-available) generally available on paid plans in August 2026. It points at tools with no AI connection, such as internal dashboards and vendor portals. Claude clicks links, moves between pages and fills in forms with your existing logins.
+- **Websites again.** Google's [auto browse](https://support.google.com/gemini/answer/16821166) in Chrome compares products, fills carts and books reservations. It is an experimental desktop feature for some paying users in the US. You take over to finish a payment, accept terms or create an account.
+- **A year earlier.** OpenAI's [ChatGPT agent](https://openai.com/index/introducing-chatgpt-agent/) launched in July 2025 with a visual browser, made to work with sites designed for people. OpenAI now marks that launch post as outdated and points to newer products.
+- **Phone apps.** Google's Gemini has [screen automation](https://support.google.com/pixelphone/answer/16940971?hl=en) on some Android phones, a beta for select apps, such as ordering food or booking a ride.
 
 ![Boromir meme: One does not simply just ask an app with no AI support](@assets/images/do_we_still_need_ui_ux/meme-app-support.png)
 
-It can, with a cost. Google's Gemini does this on some Android phones through [screen automation](https://support.google.com/pixelphone/answer/16940971?hl=en), a beta feature for select apps, such as ordering food or booking a ride. Google says Gemini can make mistakes, that you are responsible for them, and that it uses a connected app instead when one can do the job. Anthropic's [computer use docs](https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool) warn about speed, wrong click positions and prompt injection (text on a page or image that tricks the model into following it).
+It can, with a cost. "It can click" and "it finishes the job" are different claims. [ClawBench](https://arxiv.org/html/2604.08523v1), a research preprint from April 2026, gave agents 153 everyday tasks on 144 live websites, such as buying, booking and applying for jobs. The best model it tested, Claude Sonnet 4.6, passed **33.3%**. GPT-5.4 passed 6.5%. The test blocked the final submission so nothing real got sent, and an AI evaluator judged the runs. Newer models exist, so treat the numbers as a snapshot.
+
+The vendors warn you too. Google says Gemini's screen automation can make mistakes and that you are responsible for them. Anthropic's [computer use docs](https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool) mention speed, wrong click positions and prompt injection (text on a page or image that tricks the model into following it).
+
+And the website may object. Amazon took Perplexity to court over its shopping agent. In August 2026 a US appeals court [lifted the early ban](https://www.pearlcohen.com/ninth-circuit-vacates-injunction-against-perplexitys-ai-shopping-agent/) on that agent. The court kept its ruling narrow and sent the case back to the lower court, so don't read it as a green light for every agent on every site.
 
 <svg viewBox="0 0 420 372" role="img" aria-labelledby="routes-title" style="width:100%;height:auto;max-width:520px;display:block;margin:2rem auto;">
 <title id="routes-title">The assistant has two routes into an app. With native support it calls the app's actions through App Intents, AppFunctions, WebMCP or MCP Apps. Without it, it reads the screen and taps, which works in more places but is slower and less reliable</title>
@@ -239,15 +250,16 @@ Yes. I expect fewer screens for getting small things done, and a bigger job for 
 
 Here is my scorecard. "High" means the thing itself ships or is officially specified. "Medium" means the signs point that way but come with limits. "Low" means I have little proof that it is happening yet.
 
-| What I expect                           | Proof today                                   | How sure |
-| --------------------------------------- | --------------------------------------------- | -------- |
-| Apps cut steps and menus                | WhatsApp's 2024 update                        | High     |
-| Screens appear inside assistants        | ChatGPT apps, MCP Apps                        | High     |
-| Apps add doors for assistants           | The four routes above, mostly early           | Medium   |
-| You start with the assistant            | Siri AI beta, "Ask Meta AI"                   | Medium   |
-| Screens stay for checking and exploring | Checkout step-back, Gemini confirmations      | Medium   |
-| Assistants handle long forms            | Screen automation beta                        | Low      |
-| Single-task apps fade                   | The job works by voice or text, usage unknown | Low      |
+| What I expect                              | Proof today                                   | How sure |
+| ------------------------------------------ | --------------------------------------------- | -------- |
+| Assistants click through unsupported sites | Shipping, but weak on a hard live test        | Medium   |
+| Apps cut steps and menus                   | WhatsApp's 2024 update                        | High     |
+| Screens appear inside assistants           | ChatGPT apps, MCP Apps                        | High     |
+| Apps add doors for assistants              | The four routes above, mostly early           | Medium   |
+| You start with the assistant               | Siri AI beta, "Ask Meta AI"                   | Medium   |
+| Screens stay for checking and exploring    | Checkout step-back, Gemini confirmations      | Medium   |
+| Assistants handle long forms               | Screen automation beta                        | Low      |
+| Single-task apps fade                      | The job works by voice or text, usage unknown | Low      |
 
 Read the table with one warning. Proof that something **can** happen is weaker than proof that people **choose** it. Most of what I found is the first kind, and a lot of it is a beta or a preview.
 
@@ -268,4 +280,5 @@ The next question in this line is closer to home for developers: if an agent wri
 - [MCP Apps announcement](https://blog.modelcontextprotocol.io/posts/2026-01-26-mcp-apps/)
 - [WebMCP docs](https://developer.chrome.com/docs/ai/webmcp) (Chrome for Developers)
 - [AppFunctions overview](https://developer.android.com/ai/appfunctions) (Android Developers)
+- [ClawBench: can AI agents complete everyday online tasks?](https://arxiv.org/html/2604.08523v1) (preprint)
 - My earlier post: [AI skills that do not get old](/posts/ai_skills_that_do_not_get_obsolete/)
