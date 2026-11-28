@@ -15,6 +15,8 @@ A user interface (UI) exists so you can reach a service or a database without ta
 
 Now you can tell an assistant what you want, and it can send the request for you. So do we still need all those screens?
 
+This question came up during one of my company weeks, where we had discussions and debates. One of those debates asked if we still need UI/UX. This article is not a summary of that session, and it does not come directly from it. What you read here is my own thinking after coming back to the question.
+
 This is my own take, and I hold it to one rule. If I expect something in the future and I can point to evidence for it today, it will most likely happen. If I can't point to any, it stays a guess. Under each claim you will find what exists now, and where the proof is thin. It is also the first of several articles about where I think we go from here, one idea at a time.
 
 ![A hand pointing at a blank smartphone screen](https://images.unsplash.com/photo-1716113837779-dc9196cd7f5d?auto=format&fit=crop&w=1400&q=80)
