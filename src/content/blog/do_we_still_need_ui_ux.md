@@ -240,11 +240,13 @@ Screen reading widens the reach, so an app with no support can still be used thr
 
 There is a wrinkle for UX: the cleaner path may skip your screens. Your home page, your offers and your careful onboarding can all sit unseen while an assistant calls one action. Some companies may not like that, and I expect not all of them will open the door at the same speed.
 
-## What about Apple?
+### Why does Apple matter here?
 
-Apple gives a useful signal. In January 2026, Apple and Google announced in a [joint statement](https://blog.google/company-news/inside-google/company-announcements/joint-statement-google-apple/) that the next generation of Apple's foundation models (the base models behind its AI features) will be based on Google's Gemini models and cloud technology. Apple said it chose Google's technology after careful evaluation. It also said Apple Intelligence keeps running on Apple devices and on its own Private Cloud Compute.
+My view is that Apple is behind in building AI models. In January 2026, Apple and Google [announced](https://blog.google/company-news/inside-google/company-announcements/joint-statement-google-apple/) that Apple's next foundation models (the base models behind its AI features) will be based on Google's Gemini models and cloud technology.
 
-My reading: Apple left the race to build the base model on its own. That is my opinion, and the statement does not say it in those words. What it still holds is the thing this article is about: the phone, the assistant on it, and the way apps plug into that assistant.
+Apple is still preparing the iPhone for assistants. With [App Intents](https://developer.apple.com/news/?id=gdk2umrf), developers can make their app's content and actions available to Siri AI, in a developer preview for now.
+
+I see this as a strong signal. The iPhone matters enormously to Apple, and Apple is getting it ready for the AI era without relying only on its own model work.
 
 ## So, do we still need UI/UX?
 
