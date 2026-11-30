@@ -1,6 +1,6 @@
 ---
 author: Islam Muhammad
-title: "What is the real difference between Linux distros?"
+title: "How I compare Linux distros after 4 years on Ubuntu"
 description: Compare Linux distros by package manager, update model and desktop, then see why I recommend Ubuntu as a daily driver for developers.
 pubDatetime: 2026-11-28T06:30:00Z
 tags:
