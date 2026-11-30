@@ -26,7 +26,7 @@ This question came up during one of my company weeks, where we had discussions a
 
 <aside aria-label="Disclaimer" style="margin:2rem 0;padding:0.9rem 1.1rem;border:2px dashed rgba(var(--color-text-base),0.5);border-radius:8px;font-size:0.85em">
 <p style="margin:0 0 0.4em;font-size:0.75em;font-weight:700;letter-spacing:0.12em;color:rgb(var(--color-accent))">&#9888; DISCLAIMER</p>
-<p style="margin:0">This is my personal opinion. It does not speak for my employer or for any company named here. Verdicts and product details are as of November 2026, many of these features are betas, and they will change. Product names and company images belong to their owners.</p>
+<p style="margin:0">These are my own thoughts. They do not represent my company&rsquo;s direction.</p>
 </aside>
 
 <div class="wide">
