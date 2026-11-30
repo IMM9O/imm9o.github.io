@@ -90,6 +90,17 @@
     @apply hidden;
   }
 
+  /* Opt-in: <div class="wide"> lets a picture break out of the text column. */
+  .prose .wide {
+    margin-inline: -1rem;
+  }
+  @media (min-width: 640px) {
+    .prose .wide {
+      width: min(72rem, 100vw - 2rem);
+      margin-inline: calc(50% - min(36rem, 50vw - 1rem)) 0;
+    }
+  }
+
   /* ===== scrollbar ===== */
   html {
     overflow-y: scroll;
