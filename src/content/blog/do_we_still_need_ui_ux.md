@@ -2,12 +2,12 @@
 author: Islam Muhammad
 title: "Do we still need UI/UX?"
 description: Apps will stay, and I think you will open them less. My take on UI/UX in the AI era, judged against the evidence we have today.
-pubDatetime: 2026-11-28T06:00:00Z
+pubDatetime: 2026-12-07T06:00:00Z
 tags:
   - ai
   - ux
 featured: false
-draft: true
+draft: false
 ogImage: https://images.unsplash.com/photo-1716113837779-dc9196cd7f5d?auto=format&fit=crop&w=1200&h=630&q=80
 ---
 
