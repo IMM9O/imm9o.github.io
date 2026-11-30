@@ -29,7 +29,11 @@ This question came up during one of my company weeks, where we had discussions a
 <p style="margin:0">This is my personal opinion. It does not speak for my employer or for any company named here. Verdicts and product details are as of November 2026, many of these features are betas, and they will change. Product names and company images belong to their owners.</p>
 </aside>
 
-![A hand pointing at a blank smartphone screen](https://images.unsplash.com/photo-1716113837779-dc9196cd7f5d?auto=format&fit=crop&w=1400&q=80)
+<div class="wide">
+
+![A hand pointing at a blank smartphone screen](https://images.unsplash.com/photo-1716113837779-dc9196cd7f5d?auto=format&fit=crop&w=2304&h=1152&q=80)
+
+</div>
 
 <p style="text-align:center;font-size:0.9em;opacity:0.8">Photo by <a href="https://unsplash.com/@jakubzerdzicki">Jakub Żerdzicki</a> on <a href="https://unsplash.com/photos/a-person-holding-a-cell-phone-in-their-hand-5SFiVF4lfnM">Unsplash</a></p>
 
@@ -504,7 +508,7 @@ My own examples are small and come from developer work. Does a big app that mill
 
 WhatsApp does one core job, chat, and its screens still keep moving. Here is the journey of its chat list, with iPhone and Android on separate rows. The two 2024 screens line up on the right, so you can compare them:
 
-<div style="overflow-x:auto;margin:2rem 0">
+<div class="wide" style="overflow-x:auto;margin-block:2rem">
 <svg viewBox="0 0 992 786" role="img" aria-labelledby="wa-title" style="width:100%;min-width:880px;height:auto;display:block;">
 <title id="wa-title">A hand-drawn journey of the WhatsApp chat list, one row for each phone. iPhone: in 2011, Broadcast Message and Group Chat buttons, a search field, and bottom tabs Favorites, Status, Contacts, Chats and Settings; in 2024, an Ask Meta AI or Search box, All, Unread and Groups filters, and bottom tabs Updates, Calls, Communities, Chats and Settings. Android: in 2012, a Chats title bar with search and compose, and no tab bar on this screen; in 2020 and 2021, tabs at the top, Chats, Status and Calls; in 2024, the same Ask box and filters, and bottom tabs Chats, Updates, Communities and Calls</title>
 <text x="10" y="18" text-anchor="start" style="fill:rgb(var(--color-text-base));font-size:19px;font-weight:700">iPhone</text>
