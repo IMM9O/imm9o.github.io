@@ -1,7 +1,7 @@
 ---
 author: Islam Muhammad
-title: "What is the real difference between Linux distros?"
-description: Compare Linux distros by package manager, update model and desktop, then see why I recommend Ubuntu as a daily driver for developers.
+title: "How I compare Linux distros after 4 years on Ubuntu"
+description: Pop!_OS and Fedora felt mostly similar to Ubuntu to me. These are the three things I compare to tell distros apart, and where I land.
 pubDatetime: 2026-11-28T06:30:00Z
 tags:
   - linux
@@ -13,9 +13,11 @@ draft: false
 ogImage: https://images.unsplash.com/photo-1763568258143-904ea924ac53?auto=format&fit=crop&w=1200&h=630&q=80
 ---
 
-Before we start: this is not a ranking of every distro. It is a way to compare them, followed by the one I recommend for daily work and the reasons for it.
+I used Ubuntu for work, every day, for 4 years. I also tried Pop!\_OS and Fedora, and in daily use they felt mostly similar to it.
 
-I used Ubuntu for work, every day, for 4 years. I also did some distro hopping, and the daily experience felt mostly similar to me. When I compare two distros now, I look at three decisions: how I get software, how the system changes over time, and which desktop I work in.
+That leaves a fair question. If distros (Linux distributions) can feel this close, what is worth comparing when you pick one?
+
+My answer has three parts. We will build it one part at a time, and each part covers something the one before it cannot. This is the way I look at it, from the machines I used. Yours can lead you somewhere else.
 
 ![An open laptop with code on the screen in neon light](https://images.unsplash.com/photo-1763568258143-904ea924ac53?auto=format&fit=crop&w=1400&q=80)
 
@@ -23,25 +25,15 @@ I used Ubuntu for work, every day, for 4 years. I also did some distro hopping, 
 
 ## Table of contents
 
-## Which distros did I use?
+## What did I try, and what felt the same?
 
-Before Linux, I used Windows. For Linux, these three shaped my view:
+I came to Linux from Windows. Ubuntu was my work system. I also wanted to give old hardware a new life, and I was curious about the other choices.
 
 ![Three cards: Ubuntu for daily use for 4 years, Pop!_OS on some old PCs, and Fedora on one of my old laptops](@assets/images/real_difference_between_linux_distros/my-distros.png)
 
-| Distro   | Where I used it    | Why                     |
-| -------- | ------------------ | ----------------------- |
-| Ubuntu   | Daily, for 4 years | Work                    |
-| Pop!\_OS | Some old PCs       | Old hardware, curiosity |
-| Fedora   | An old laptop      | Old hardware, curiosity |
+Pop!\_OS went on some old PCs and Fedora on an old laptop. The daily experience felt mostly similar. I did not run Arch, openSUSE or an atomic system as my daily system, so what I say about those is how they work, not how they feel to live with.
 
-I wanted to give old hardware a new life, and I was curious. Pop!\_OS and Fedora felt mostly similar to Ubuntu in daily use. I did not run Arch, openSUSE or the atomic systems as my daily system, so read those parts as an explanation of how they work.
-
-## What sits on top of the shared base?
-
-The distros here share the Linux kernel and much of the tooling around it. Your shell, Git and SSH habits move with you. The differences come from the choices on top of that base.
-
-On a desktop system, it helps to separate the display system, the compositor or window manager, the desktop environment and the package manager.
+Part of that similarity has a plain explanation. These systems share the Linux kernel and much of the tooling around it, so shell, Git and SSH habits move with you. A desktop system then stacks more parts on that base.
 
 <svg viewBox="0 0 420 378" role="img" aria-labelledby="stack-title" style="width:100%;height:auto;max-width:520px;display:block;margin:2rem auto;">
 <title id="stack-title">A pyramid of the Linux desktop. From the base: kernel, display system, compositor or window manager, and desktop environment. The package manager installs these parts</title>
@@ -63,11 +55,15 @@ On a desktop system, it helps to separate the display system, the compositor or 
 <text x="210" y="354" text-anchor="middle" style="fill:rgb(var(--color-text-base));font-size:14px">talks to the hardware</text>
 </svg>
 
-This picture is simplified. The package manager sits outside the pyramid because it installs these parts and is not a graphical layer. The update model is not in the picture either, because it describes how the parts change.
+The package manager sits outside the pyramid because it installs these parts. It is also the first thing I compare.
 
-## Difference 1: the package manager
+## First: how do I get my software?
 
-The package manager and its repositories decide which software you get, which version, and who maintains it. The command syntax is the small part.
+One habit from Linux stayed with me: I expect one default tool to manage my installed apps and packages.
+
+It showed when I moved to macOS. Apps there can come from different places, such as the App Store. I went looking for something similar and found Homebrew. I did not use Homebrew on Linux, although I know it is available there.
+
+So when I look at a distro, I ask which package manager it has and what its repositories (its software sources) offer.
 
 | Family  | Tool and format | Examples             |
 | ------- | --------------- | -------------------- |
@@ -75,57 +71,15 @@ The package manager and its repositories decide which software you get, which ve
 | Red Hat | DNF, `.rpm`     | Fedora, RHEL         |
 | Arch    | pacman          | Arch, EndeavourOS    |
 
-### APT: Ubuntu, Pop!\_OS and their family
+Pop!\_OS builds on Ubuntu, so it uses APT too. Between families, the commands are only part of the change. Package names can differ: a development library can end in `-dev` on Ubuntu and in `-devel` on Fedora. A project guide written only for Ubuntu then needs some translation on Fedora.
 
-Debian uses APT, and so do the distros built on it, such as Ubuntu. Pop!\_OS and Linux Mint build on Ubuntu.
+Flatpak, Snap and AppImage work across distros, which narrows this gap for many desktop apps. System tools and libraries still depend on the distro.
 
-Its practical advantage is reach. Many vendors publish Ubuntu instructions, so installing developer tools often starts with an `apt` command that you can take from their documentation.
+**The answer so far:** I compare where the software comes from. That still does not say when a new version of it will reach the machine.
 
-You can add third-party repositories, such as a PPA (a personal software repository for Ubuntu). Add one only if you trust its owner, because its packages can run with full system rights during installation. Each extra source is also one more thing to review before a version upgrade.
+## Second: when does my system change?
 
-### DNF: Fedora and its family
-
-Fedora uses DNF, and you also find it on Red Hat Enterprise Linux and related server systems. If you know APT, the daily commands are quick to learn.
-
-The part that costs time is naming. A development library can end in `-dev` on Ubuntu and in `-devel` on Fedora. Picture a project README that lists Ubuntu packages only. On Fedora, you must find the matching names before the build works. `dnf search` helps with that.
-
-Fedora keeps its main repositories focused on free and open source software. For some extra software, such as certain media codecs, users add RPM Fusion (a community repository).
-
-### Pacman: Arch and its family
-
-Arch Linux and distros based on it, such as EndeavourOS and Manjaro, use pacman. Arch does not support partial upgrades, so you upgrade the full system and do not update one package against an old base.
-
-Arch users also have the AUR (Arch User Repository), a large collection of build recipes that the community writes. It is not an official repository. Read a recipe before you build it, the same way you read a script before you run it.
-
-### What about Flatpak, Snap and AppImage?
-
-These formats work across distros, so they make the first difference smaller for desktop apps.
-
-| Format   | What to know                                                     |
-| -------- | ---------------------------------------------------------------- |
-| Flatpak  | Shared runtimes and permissions. Flathub is its best known store |
-| Snap     | Comes from Canonical. Ubuntu includes it                         |
-| AppImage | One executable file, no classic installation                     |
-
-The trade-off is that these apps can use more disk space, and some need extra permission changes to reach your files. For system tools and libraries, you still depend on the package manager of your distro.
-
-### How do you choose a package manager?
-
-Do not choose by command length. Choose by the answer to these questions:
-
-- Does the software that you need for work give official packages for this system?
-- Does your team or your server use the same family? If your servers run Ubuntu, an Ubuntu laptop lets you test the same package names.
-- When something breaks, can you find help for it?
-
-### Why do I care about this one?
-
-On Linux, I got used to one default tool that manages installed apps and packages. When I moved to macOS, I looked for something similar and found Homebrew. Apps on macOS can come from different places, such as the App Store, so I wanted one tool for my packages. I did not use Homebrew on Linux, although I know it is available there.
-
-That habit came with me. My feelings about the move to macOS need their own article.
-
-## Difference 2: the update model
-
-The second decision is how the system changes under you. The three terms you meet are point release, rolling release and atomic updates.
+Two distros can use the same kind of tool and move at very different speeds. These are the three words you will meet.
 
 <svg viewBox="0 0 420 394" role="img" aria-labelledby="updates-title" style="width:100%;height:auto;max-width:520px;display:block;margin:2rem auto;">
 <title id="updates-title">Three update rhythms. Point release is a calendar with a few big events, rolling is a stream of small changes, and atomic switches between two complete system states</title>
@@ -168,70 +122,27 @@ The second decision is how the system changes under you. The three terms you mee
 <text x="210" y="372" text-anchor="middle" style="fill:rgb(var(--color-text-base));font-size:14px">switch forward, or go back</text>
 </svg>
 
-### Point release: planned versions
-
-A point release distro publishes numbered versions. Inside one version, you mostly get security patches and bug fixes. The big changes wait for the next version.
-
-Ubuntu ships a new release every April and October. Every two years, the April release is an LTS (long-term support) version with five years of standard support. The releases between them get nine months. Fedora also releases about twice a year, and each version gets updates for about 13 months. Fedora moves to new software sooner than an Ubuntu LTS does.
-
-The gain is that you know when the big changes arrive. The cost is that some apps and libraries in the official repositories get older while you stay on one version.
-
-Picture a work laptop one day before a release deadline. You do not want a new version of your desktop or compiler that morning. A point release lets you plan the upgrade for a quiet week.
-
-Before a version upgrade, back up your files, read the release notes, and turn off or check your third-party repositories. And do not stay on a version after its support ends, because the security fixes stop.
-
-### Rolling release: always moving
-
-A rolling release has no big version jumps. New packages arrive when the distro is ready to ship them. Arch Linux and openSUSE Tumbleweed work this way.
-
-The gain is fresh software: new kernels, drivers and developer tools reach you early. This can help when your hardware is very new.
-
-The cost is attention. Changes arrive all the time, and one of them can need a manual step. Rolling does not mean broken, but it does mean that you take part in the maintenance.
-
-![The "This is fine" dog sits in a burning room: skipped the update news](@assets/images/real_difference_between_linux_distros/rolling-update.png)
-
-If you pick a rolling distro, use this short checklist:
-
-- Update often, so each upgrade stays small.
-- On Arch, read the news on the official website before you upgrade.
-- Keep a backup and a live USB (a USB drive that can start a Linux system).
-- Do not start a big upgrade right before an important meeting.
-
-### Atomic: all or nothing
-
-Atomic describes how the system applies an update. The update succeeds as a whole, or the system stays as it was. You do not get a half-updated system after a power cut.
-
-Many atomic distros keep the base system read-only and keep the previous version. If the new one causes a problem, you start the old one again. Fedora Atomic Desktops (such as Silverblue and Kinoite) work this way. SteamOS on the Steam Deck also updates a read-only system image. NixOS reaches a similar goal in a different way: you describe the system in configuration files, and you can start an earlier generation.
-
-Atomic is not the opposite of point release or rolling. It answers a different question. Point and rolling tell you when new versions arrive, and atomic tells you how the system installs them. A distro can combine them. Fedora Silverblue, for example, has numbered releases and atomic updates.
-
-The cost is a change in habits. You usually install desktop apps as Flatpaks, and you do development work inside containers with tools such as Toolbx or Distrobox. You can add some packages to the base system, but that is not the first option. Also remember that a system rollback is not a backup of your files.
-
-Choose atomic if you want a system that is hard to damage and you accept its way of installing software. If you like to change system files by hand, a traditional distro will feel easier.
-
-### The three models side by side
-
 | Model         | You get                         | You accept         |
 | ------------- | ------------------------------- | ------------------ |
 | Point release | Big changes on planned versions | Upgrade days       |
 | Rolling       | New software early              | Regular care       |
 | Atomic        | The old system as a way back    | New install habits |
 
-Examples: Ubuntu and Fedora Workstation use point releases. Arch and openSUSE Tumbleweed roll. Silverblue, Kinoite and SteamOS are atomic. With a traditional point or rolling system, plan your own way back with backups or system snapshots.
+Ubuntu and Fedora Workstation use point releases. Ubuntu publishes a version every April and October, and every second April brings an LTS (long-term support) version. Fedora moves to new software sooner than an Ubuntu LTS does.
 
-## Difference 3: the desktop environment
+Arch and openSUSE Tumbleweed are rolling. New packages keep arriving, so the maintenance is spread through the year. On Arch, that includes reading the official news before an upgrade, because a change can need a manual step.
 
-This choice changes how your computer feels more than the other two do. These are seven desktops that you will meet:
+![The "This is fine" dog sits in a burning room: skipped the update news](@assets/images/real_difference_between_linux_distros/rolling-update.png)
 
-| Desktop    | Character              | Seen on             |
-| ---------- | ---------------------- | ------------------- |
-| GNOME      | Focused, few options   | Ubuntu, Fedora      |
-| KDE Plasma | Very configurable      | Kubuntu, Fedora KDE |
-| COSMIC     | Tiling built in, young | Pop!\_OS            |
-| Cinnamon   | Classic layout         | Linux Mint          |
-| Xfce       | Light, traditional     | Xubuntu             |
-| LXQt       | Light, Qt based        | Lubuntu             |
-| Budgie     | Clean, classic         | Ubuntu Budgie       |
+Atomic describes how an update is applied: all of it, or none of it. Fedora Silverblue and Kinoite keep a previous version you can start again. It is a separate question from release timing, so one distro can have numbered versions and atomic updates. A system rollback does not replace a backup of your files.
+
+None of the three wins for everyone. Someone who wants the newest software can be happy with the same rolling system that another person finds tiring.
+
+**The answer so far:** software source, then pace of change. Both can match on two machines that still look nothing alike.
+
+## Third: how does it feel to work in it?
+
+The desktop environment is the part you touch all day: panels, windows, settings and the app launcher. One distro can offer several, and two distros can share one.
 
 <svg viewBox="0 0 420 420" role="img" aria-labelledby="wheel-title" style="width:100%;height:auto;max-width:520px;display:block;margin:2rem auto;">
 <title id="wheel-title">A wheel of seven desktops: GNOME, KDE Plasma, COSMIC, Cinnamon, Xfce, LXQt and Budgie</title>
@@ -276,74 +187,29 @@ This choice changes how your computer feels more than the other two do. These ar
 <text x="94.3" y="135.7" text-anchor="middle" style="fill:rgb(var(--color-text-base));font-size:14px">clean</text>
 </svg>
 
-This is why two distros can look like different worlds while they share a package manager. It also explains the opposite case, where two distros with the same desktop look almost the same.
+| Desktop    | Character              | Seen on             |
+| ---------- | ---------------------- | ------------------- |
+| GNOME      | Focused, few options   | Ubuntu, Fedora      |
+| KDE Plasma | Very configurable      | Kubuntu, Fedora KDE |
+| COSMIC     | Tiling built in, young | Pop!\_OS            |
+| Cinnamon   | Classic layout         | Linux Mint          |
+| Xfce       | Light, traditional     | Xubuntu             |
+| LXQt       | Light, Qt based        | Lubuntu             |
+| Budgie     | Clean, classic         | Ubuntu Budgie       |
 
-You are not locked to one desktop. Most traditional distros let you install another one. If you are new to Linux, I suggest a different path: pick an edition that ships with the desktop you want. Two desktops on one system can leave you with double apps and mixed settings.
+### What happened when I tried to change the feel?
 
-### GNOME: simple and focused
+I was keen to make my Ubuntu look like macOS 26, and I found a way to do it with open source work. My laptop may have felt bad and slow because of some of those settings.
 
-GNOME is the default desktop of Ubuntu and Fedora Workstation. Ubuntu changes it with a dock on the side and its own theme, while Fedora stays close to the original design.
+I say "may" because I did not measure it or find a setting that caused it. It still raises a question for any heavy visual change: can you undo it if the machine starts to feel worse? A backup or a system snapshot before the change, and one change at a time, make that easier to answer.
 
-It gives you a clean screen, workspaces, and one overview where you search for apps and move between windows. It has fewer options in its main settings. For more changes, people use extensions, and an extension can stop working after a GNOME upgrade.
+Under the desktop you will also meet X11 and Wayland, which handle drawing and input. Wayland is the newer one and keeps apps more isolated from each other. If you depend on a tool for screen recording, remote control or global shortcuts, test it on the setup you plan to use.
 
-Try GNOME if you like a calm screen and you are happy to learn its workflow. If you expect it to behave like Windows, the first days can feel strange.
+**The answer so far:** software source, pace of change and daily feel. Now the useful part: what do you do with them?
 
-### KDE Plasma: change what you want
+## So how do I use these three?
 
-KDE Plasma starts with a layout that a Windows user will recognize: a panel at the bottom, an app menu and a system tray. Then it lets you change a lot, including panels, widgets, shortcuts and window rules.
-
-The gain is control. The cost is that many options can distract you. Fedora has a KDE edition, Kubuntu is the Ubuntu flavor with Plasma, and many other distros offer it.
-
-Try Plasma if you often think "I wish I could move this button". You can keep the defaults and change one thing at a time when it bothers you.
-
-### COSMIC: the new one
-
-COSMIC is the desktop from System76, the company that makes Pop!\_OS. Older Pop!\_OS versions used a customized GNOME. System76 then wrote its own desktop in the Rust programming language, and COSMIC is the default in Pop!\_OS 24.04 LTS.
-
-It brings window tiling (the system places windows side by side for you) and workspaces into the desktop itself. This can suit a developer who keeps an editor, a terminal and a browser open together.
-
-COSMIC is much younger than GNOME and Plasma. Before you move a work machine to it, make sure that the features you depend on work well, for example screen sharing and your monitor setup.
-
-### Cinnamon, Xfce, LXQt and Budgie
-
-Cinnamon comes from the Linux Mint project and keeps a classic layout. Xfce and LXQt are lighter, and people often pick them for older or weaker hardware. Budgie is another option with a clean, classic style.
-
-If you want to bring an old PC back to life, put a lighter desktop on your test list. Test it on the real machine, because the browser and its open tabs can use more memory than the desktop.
-
-### What happens when you reshape a desktop?
-
-I was keen to make my Ubuntu look like macOS 26, and I found a way to do it with open source work. Some of those settings may be what made my laptop feel bad and slow. I did not measure it or find which setting was responsible, so treat it as a suspicion.
-
-If you want to try a heavy visual change, use this order:
-
-1. Take a system snapshot or a backup first.
-2. Note how the machine behaves before the change.
-3. Add one theme or extension at a time, then use it for a few days.
-4. Keep a list of what you installed, so you can remove it.
-5. If the machine feels slower, undo the latest change and compare.
-
-## Where do X11 and Wayland fit?
-
-X11 is the long-used window system. Wayland is the newer protocol that major desktops and distros moved to, or are moving to. With Wayland, the compositor also does the job of the display server. With X11, the display server and the window manager are separate programs.
-
-| Topic      | X11                                | Wayland                   |
-| ---------- | ---------------------------------- | ------------------------- |
-| Design     | Separate server and window manager | Compositor does both jobs |
-| App access | Apps can observe each other        | Apps are more isolated    |
-
-It matters when a tool records your screen, controls other windows or sets global shortcuts. If one of your important tools has this job, test it on a live USB first. Your distro and desktop usually pick the default, so I do not count it as a fourth main difference.
-
-## So why does one distro feel better than another?
-
-The three layers explain most of the feeling, but not all of it. Distro teams also choose the default apps, the installer, the theme, the driver setup and the documentation.
-
-These details can matter a lot on your hardware. One distro can set up your graphics card or Wi-Fi with less work than another. This is where "less important than the three" does not mean "not important". No table can tell you that your laptop will wake from sleep in the right way. Only a test can.
-
-Support and community matter too. A small distro that one or two people maintain can be a fun experiment. For your main machine, look at how often it ships security updates and how easy it is to get help.
-
-## How do you pick your distro?
-
-Answer three questions in this order. You will get a short list to test, and that is enough.
+I read them as three questions, and use the answers to cut a long list down to two names.
 
 <svg viewBox="0 0 420 404" role="img" aria-labelledby="pick-title" style="width:100%;height:auto;max-width:520px;display:block;margin:2rem auto;">
 <title id="pick-title">A funnel for choosing a distro: required software, then update model, then desktop, which leaves two distros to test on a live USB</title>
@@ -363,94 +229,31 @@ Answer three questions in this order. You will get a short list to test, and tha
 <text x="210" y="360" text-anchor="middle" style="fill:rgb(var(--color-text-base));font-size:14px">USB</text>
 </svg>
 
-### Question 1: what software must work?
+1. **Which software must work?** Its official install pages show which systems it supports.
+2. **How much change do you want, and when?** Planned versions, a steady stream, or updates with a way back.
+3. **How do you want to work?** A focused screen, many options, built-in tiling or a classic layout.
 
-Write down the apps and tools that you cannot work without. Then open their official download or install pages and see which systems they support.
+Then the real machine gets a vote. A live USB, where the distro offers one, lets you try Wi-Fi, sound, an external monitor and your daily apps before you install. Installed behavior can differ, so back up your files first. Defaults, drivers, documentation and community help can also separate two distros that look equal on these three questions.
 
-If most of them give `.deb` packages and Ubuntu instructions, start in the APT family. If your servers belong to the Red Hat family, Fedora lets you practice with DNF. Fedora is not the same system as your server, so test server builds on the server's own distro or in a matching container.
+## Where do I land?
 
-If an app that you need does not run on Linux at all, no distro choice fixes that. Find this out before you wipe a disk.
+For developers, and for anyone who wants less hassle and less setup, my recommendation is Ubuntu LTS as a daily driver. The reasons that matter to me are widely supported packages and little setup. It is also what I used for work for 4 years.
 
-### Question 2: how do you want updates?
+Official pages add facts about support, as I read them in November 2026:
 
-- "I want to plan big changes": pick a point release. If you want to wait longer between upgrades, look at an LTS.
-- "I want new software early, and I accept maintenance": pick a rolling release.
-- "I want an easy way back after a bad update": pick an atomic system.
+| Source                                                             | What it says                                                                                    |
+| ------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------- |
+| [Ubuntu](https://ubuntu.com/about/release-cycle)                   | An LTS gets 5 years of standard security maintenance for the Main repository                    |
+| [Ubuntu Pro](https://ubuntu.com/pro)                               | Longer coverage; the release cycle page says it is free for personal use on up to five machines |
+| [Certified hardware](https://ubuntu.com/certified)                 | Canonical tests the listed models                                                               |
+| [Docker](https://docs.docker.com/engine/install/)                  | Ubuntu is a supported platform                                                                  |
+| [Microsoft](https://learn.microsoft.com/en-us/windows/wsl/install) | Ubuntu is the default distro for a WSL install                                                  |
 
-Be honest about your time. A rolling system can be a great teacher on a spare machine. On a machine that pays your salary, choose the amount of surprise that you can handle.
+These facts do not promise a trouble-free machine, and other distros have vendor support too. Docker lists Fedora and Debian as well. If you want newer software on planned versions, Fedora is a sensible choice. If you want rolling or atomic updates, your three answers will point somewhere else, and that is fine.
 
-### Question 3: how should the desktop feel?
+> So how do I compare two distros? I look at where the software comes from, when the system changes and how it feels to work in it. Then I try it on the machine that has to run it.
 
-- A clean and focused screen: try GNOME.
-- A familiar layout with many options: try KDE Plasma.
-- Built-in tiling and a young project that is growing: try COSMIC.
-- A classic layout or an older machine: try Cinnamon, Xfce or LXQt.
-
-### Your short list
-
-| If you want                                      | Put these on your test list                   |
-| ------------------------------------------------ | --------------------------------------------- |
-| Planned upgrades and many Ubuntu guides          | Ubuntu LTS (GNOME) or Kubuntu LTS (Plasma)    |
-| Newer software with planned versions             | Fedora Workstation (GNOME) or Fedora KDE      |
-| COSMIC on an APT system                          | Pop!\_OS                                      |
-| A classic desktop on an APT system               | Linux Mint (Cinnamon or Xfce)                 |
-| Rolling updates and to build the system yourself | Arch Linux                                    |
-| Rolling updates with a more ready setup          | openSUSE Tumbleweed                           |
-| Atomic updates on a desktop                      | Fedora Silverblue (GNOME) or Kinoite (Plasma) |
-
-### Test before you install
-
-A live USB lets you try many distros without installing them. Not all of them offer a live mode, so check the download page. Take two names from your list and test these on your real machine:
-
-1. Connect to Wi-Fi and pair your Bluetooth devices.
-2. Play sound and test the microphone and camera.
-3. Connect your external monitor.
-4. Close the lid, wait, and open it again, if the live system allows it.
-5. Open the apps that you need, or find how to install them.
-6. Use the desktop for your normal tasks for at least half an hour.
-
-A virtual machine is also good for learning the desktop and the package manager. It does not test your Wi-Fi, sleep or graphics in the same way. Some hardware behaves differently after a full installation, so keep a backup of your files before you install.
-
-## Which distro do I recommend?
-
-For a developer, or anyone who wants less hassle and less setup, I recommend Ubuntu as the daily driver, in its LTS version. You get widely supported packages, and it is the one I used for work for 4 years. The experiment with the macOS look is also a reminder to keep the base simple.
-
-Do not take only my word for it. These points come from official pages that I read in November 2026.
-
-### How long is it maintained?
-
-Canonical publishes an LTS every two years. The [release cycle page](https://ubuntu.com/about/release-cycle) lists 5 years of standard security maintenance for packages in the Main repository. For 26.04 LTS, that runs to May 2031. You know the date before you install.
-
-### Can you get longer coverage at home?
-
-[Ubuntu Pro](https://ubuntu.com/pro) extends coverage to 10 years for the Main and Universe repositories, and a paid legacy add-on goes further. The release cycle page says that Pro is free for personal use on up to five machines. The Universe part matters, because the standard 5 years cover Main only.
-
-### Is the hardware tested?
-
-Canonical runs a [certified hardware catalogue](https://ubuntu.com/certified) for laptops, desktops and other devices. Its page describes more than 500 compatibility tests, including wireless, Bluetooth, audio and power management. This applies to the listed systems, so search for your exact model.
-
-### Do other vendors support it?
-
-| Source                                                             | What it says                                                    |
-| ------------------------------------------------------------------ | --------------------------------------------------------------- |
-| [Docker](https://docs.docker.com/engine/install/)                  | Ubuntu is a supported platform on all five listed architectures |
-| [Microsoft](https://learn.microsoft.com/en-us/windows/wsl/install) | Ubuntu is the default distro that WSL installs                  |
-
-Docker supports other distros too, Debian and Fedora among them. Its page also says that it does not test or verify installation on derivative distros. The WSL default does not prove anything about a laptop, but it shows which distro a Windows developer gets without choosing.
-
-### What do these pages not prove?
-
-They show maintenance periods, tested models and vendor support. They do not promise that your machine will have no problems, and they do not show that Ubuntu is safer than each other distro. You still need updates, backups and care with third-party repositories.
-
-### When should you choose something else?
-
-| Your need                        | Look at                      |
-| -------------------------------- | ---------------------------- |
-| Newer software, planned versions | Fedora                       |
-| Rolling updates                  | Arch or Tumbleweed           |
-| Atomic updates                   | Fedora Silverblue or Kinoite |
-
-> My pick for low hassle is Ubuntu LTS. Check your hardware and your must-have software before you install it.
+Which of the three matters most on your machine? Start your short list there.
 
 ## Need more?
 
