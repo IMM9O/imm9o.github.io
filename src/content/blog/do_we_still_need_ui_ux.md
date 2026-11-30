@@ -447,7 +447,7 @@ The same list has misses:
 
 The tubes teach the most. New York [started sending mail through pneumatic tubes in 1897](https://en.wikipedia.org/wiki/Pneumatic_tube_mail_in_New_York_City) (capsules pushed by air pressure), so the evidence was real. Working was not enough, because tubes also had to beat the other options. A [history hosted by the US Postal Service](https://about.usps.com/who-we-are/postal-history/pneumatic-tubes.pdf) describes high costs, containers too small for parcels and capacity that did not grow with the mail. Trucks became the better choice, and the system ended in 1953. London had tried [larger tubes for mail and parcels](https://en.wikipedia.org/wiki/London_Pneumatic_Despatch_Company) before 1900, and its Post Office dropped them by 1874 after finding no substantial time savings.
 
-So evidence today is where a claim starts. You also have to ask if the idea is spreading and what stands against it. I use this as my guide:
+So evidence today is where a claim starts. I also have to ask if the idea is spreading and what stands against it. I use this as my guide:
 
 <div style="margin:2rem 0;padding:1rem 1.25rem;border:2px solid rgb(var(--color-accent));border-radius:14px;background:rgba(var(--color-accent),0.12)">
 <p style="margin:0 0 0.4em;font-size:0.75em;font-weight:700;letter-spacing:0.12em;color:rgb(var(--color-accent))">THE GUIDE</p>
@@ -468,17 +468,17 @@ It is not real math, and you can't put numbers in it. It is three questions I as
 
 I will use this guide for the claims here and for the ones in later articles. A verdict can change when the evidence changes. Looking back at 1900 is also much easier than judging today, so expect me to get some wrong.
 
-## What is my prediction?
+## Where did my view start?
 
-TL;DR: **apps stay, you open them less, and the assistant becomes the place where you start.** An app's screen shows up when you need to check something or look around.
+My AI use started with coding assistants, and now I work with an agent next to my IDE (the code editor). I ask the coding agent to run Git, GitHub and deploy steps when I could click through a web UI. I also ask AI for a setting or an answer before I dig through menus or docs. These are small moves, and both skip a screen that was built for the same job.
 
-Take a meeting. Today you open the calendar app, find the day, tap the plus button, fill in a form and save. In the version I expect, you say "book 30 minutes with the design team on Tuesday". The assistant finds a slot and shows you that day's agenda right there, so you can see what the meeting sits next to. You confirm. You open the full calendar app when you want to plan your whole week.
+So my prediction is this. TL;DR: **apps stay, you open them less, and the assistant becomes the place where you start.** An app's screen shows up when you need to check something or look around.
+
+Take a meeting as an example. Today you open the calendar app, find the day, tap the plus button, fill in a form and save. In the version I expect, you say "book 30 minutes with the design team on Tuesday". The assistant finds a slot and shows you that day's agenda right there, so you can see what the meeting sits next to. You confirm. You open the full calendar app when you want to plan your whole week.
 
 I don't expect the calendar app to die. I expect you to open it less often for small jobs.
 
-Where do I stand today? My AI use started with coding assistants, and now I work with an agent next to my IDE (the code editor). I ask the coding agent to run Git, GitHub and deploy steps when I could click through a web UI. I also ask AI for a setting or an answer before I dig through menus or docs. These are small moves, and both skip a screen that was built for the same job.
-
-## How did we get here?
+### Why do I expect this?
 
 Each big change in interfaces moved the computer a step closer to how you already express yourself. Early programmers spoke the machine's language. Command lines let you type words, as long as you learned the exact ones. Graphical interfaces let you point at things, and touch removed the mouse. With AI models you can write a sentence the way you would say it to a person.
 
@@ -496,9 +496,9 @@ Each big change in interfaces moved the computer a step closer to how you alread
 <path d="M20 58 L190 58 M180 51 L192 58 L180 65" style="fill:none;stroke:rgb(var(--color-accent));stroke-width:2.5"/>
 </svg>
 
-Notice that the old steps did not vanish. You still use a terminal, and you still use a mouse. A new step takes over the jobs it does better. I expect the same from assistants.
+The old steps did not vanish. I expect the same from assistants: a new step takes over the jobs it does better.
 
-I also think AI is one of the most human inventions we have made. That is a big claim, and it gets its own article.
+My own examples are small and come from developer work. Does a big app that millions of people use show any pressure to shorten paths?
 
 ## What does a real app teach us about UI change?
 
@@ -526,7 +526,7 @@ First, look at how designers keep pulling useful actions to places you can see. 
 
 My take is that WhatsApp is pushing hard on two things: bringing the iPhone and Android experiences closer, and taking actions out of long paths and menus.
 
-Meta's [own account of the 2024 update](https://www.meta.com/design-at-meta/blog/whatsapp-user-interface-update/) backs the second one clearly:
+Meta's [own account of the 2024 update](https://www.meta.com/design-at-meta/blog/whatsapp-user-interface-update/) describes changes in line with the second one:
 
 - The bottom bar on Android is there to help people find what they need faster.
 - On iPhone, a small tray that expands replaced a full-screen attachment menu.
@@ -540,9 +540,11 @@ Cutting steps this way means **better screens**, with the common actions one tap
 
 The AI entry point sits at the top of the main screen. One app can't prove where the whole industry goes. It does show where one very large product decided to put "ask".
 
+Shorter paths still leave you looking for the right button. How much do those extra clicks matter?
+
 ## Is the three-click rule real?
 
-You may have heard it in mobile and web work: a feature more than three clicks away is a hidden feature. It is a real and well-known rule of thumb, but **it does not hold up.**
+I heard this one in mobile work: a feature more than three clicks away is a hidden feature. I wasn't sure it was true, so I checked. It is a well-known rule of thumb, but **it does not hold up.**
 
 [Nielsen Norman Group calls the rule false](https://www.nngroup.com/articles/3-click-rule/) and says no published study supports it. The article cites a 2003 test by Josh Porter, which found that people did not give up more often after three clicks, and their satisfaction did not drop. What helps more:
 
@@ -551,6 +553,8 @@ You may have heard it in mobile and web work: a feature more than three clicks a
 - Fast screens. Five quick clicks can beat three slow ones.
 
 Why does a myth belong in an article about AI? Because the real problem under it is true: people can't use what they can't find. A text box looks like it solves that, since there is nothing to dig through. It also hides **everything**. A menu at least shows you what the app can do. An empty box asks you to know it already.
+
+So a text box does not replace every screen. Which ones could it replace?
 
 ## Which screens will you open less?
 
@@ -566,13 +570,15 @@ The evidence today is real but early. Apple says its new [Siri AI](https://www.a
 
 Booking, signing up and changing a setting often turn into five screens in a row. You know the result you want, and the wizard makes you translate it into its fields. An assistant can do that translation, ask you only for what is missing, and show the result.
 
-Be careful here, because money raises the bar. OpenAI tried checkout inside ChatGPT, then [stepped back in March 2026](https://openai.com/index/powering-product-discovery-in-chatgpt/). It wrote that the first version of Instant Checkout did not offer the flexibility it aimed for, and let merchants use their own checkout screens. A form that looks boring can carry rules, options and trust that are hard to move into a chat.
+Money raises the bar here. OpenAI tried checkout inside ChatGPT, then [stepped back in March 2026](https://openai.com/index/powering-product-discovery-in-chatgpt/). It wrote that the first version of Instant Checkout did not offer the flexibility it aimed for, and let merchants use their own checkout screens. A form that looks boring can carry rules, options and trust that are hard to move into a chat.
 
 ### Dashboards and search screens
 
 Many screens exist so you can find one number or one record. You pick a date range, add two filters and read one line. "How many orders failed yesterday?" is shorter than that path.
 
 This works when your question is clear. A dashboard still earns its place when you don't know the question yet and want something odd to catch your eye.
+
+So far: a sentence can take over small, clear jobs. That leaves the jobs where one sentence is not enough.
 
 ## Which screens stay?
 
@@ -614,6 +620,8 @@ This is the strongest sign I see. The people building chat tools are putting UI 
 
 Prompting has its own cost. You have to know what you want and put it into words. Nielsen Norman Group [wrote in 2024](https://www.nngroup.com/articles/response-outlining/) that some people can't state their needs at the start, and that buttons and suggestions inside a chatbot can cut the effort. Jakob Nielsen calls this [the articulation barrier](https://www.uxtigers.com/post/ai-articulation-barrier), and in 2023 estimated that many people struggle to write well enough to get strong results. He calls his numbers rough, so read them that way. The point still matters for design: a button is often faster than a sentence.
 
+So far: some screens fade for small jobs, and others stay, sometimes inside the chat. Both need the assistant to reach your app.
+
 ## Do apps need to support AI?
 
 For the assistant-first world to work well, the assistant needs a safe way to act inside your app. That applies to mobile **and** web. An app can describe its actions ("create event", "track order") so an assistant can call them directly, with no guessing about which button to press.
@@ -642,11 +650,11 @@ This already ships:
 
 ![Boromir meme: One does not simply just ask an app with no AI support](@assets/images/do_we_still_need_ui_ux/meme-app-support.png)
 
-It can, with a cost. "It can click" and "it finishes the job" are different claims. [ClawBench](https://arxiv.org/html/2604.08523v1), a research preprint from April 2026, gave agents 153 everyday tasks on 144 live websites, such as buying, booking and applying for jobs. The best model it tested, Claude Sonnet 4.6, passed **33.3%**. GPT-5.4 passed 6.5%. The test blocked the final submission so nothing real got sent, and an AI evaluator judged the runs. Newer models exist, so treat the numbers as a snapshot.
+It can, with a cost. "It can click" and "it finishes the job" are different claims. [ClawBench](https://arxiv.org/html/2604.08523v1), a research preprint from April 2026, gave agents 153 everyday tasks on 144 live websites, such as buying, booking and applying for jobs. The best model it tested, Claude Sonnet 4.6, passed **33.3%**. GPT-5.4 passed 6.5%. The test blocked the final submission so nothing real got sent, and an AI evaluator judged the runs. Newer models exist, so the numbers are a snapshot.
 
 The vendors warn you too. Google says Gemini's screen automation can make mistakes and that you are responsible for them. Anthropic's [computer use docs](https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool) mention speed, wrong click positions and prompt injection (text on a page or image that tricks the model into following it).
 
-And the website may object. Amazon took Perplexity to court over its shopping agent. In August 2026 a US appeals court [lifted the early ban](https://www.pearlcohen.com/ninth-circuit-vacates-injunction-against-perplexitys-ai-shopping-agent/) on that agent. The court kept its ruling narrow and sent the case back to the lower court, so don't read it as a green light for every agent on every site.
+And the website may object. Amazon took Perplexity to court over its shopping agent. In August 2026 a US appeals court [lifted the early ban](https://www.pearlcohen.com/ninth-circuit-vacates-injunction-against-perplexitys-ai-shopping-agent/) on that agent. The court kept its ruling narrow and sent the case back to the lower court, so it is not a green light for every agent on every site.
 
 <svg viewBox="0 0 420 372" role="img" aria-labelledby="routes-title" style="width:100%;height:auto;max-width:520px;display:block;margin:2rem auto;">
 <title id="routes-title">The assistant has two routes into an app. With native support it calls the app's actions through App Intents, AppFunctions, WebMCP or MCP Apps. Without it, it reads the screen and taps, which works in more places but is slower and less reliable</title>
@@ -708,16 +716,16 @@ Here is my scorecard, using the guide from the start. These verdicts are as of N
 | You open apps less                         | Some jobs work without the app, no usage proof     | Open    |
 | Apps cut steps and menus                   | My one example is WhatsApp                         | Open    |
 
-Look at "You open apps less". It is the heart of my take, and my own guide marks it **Open**. I believe it, but I can't yet show that people are doing it. If I find that evidence, or evidence against it, the verdict changes.
+"You open apps less" is the heart of my take, and my own guide marks it **Open**. I believe it, but I can't yet show that people are doing it. If I find that evidence, or evidence against it, the verdict changes.
 
-Read the table with one warning. Proof that something **can** happen is weaker than proof that people **choose** it. Most of what I found is the first kind, and a lot of it is a beta or a preview.
+The table has one limit. Proof that something **can** happen is weaker than proof that people **choose** it. Most of what I found is the first kind, and a lot of it is a beta or a preview.
 
-If you build apps, here is where I would start:
+If I were building an app today, this is where I would start. A team with other users or limits could fairly start somewhere else.
 
-1. List the five actions people come to your app for. Check which of them your platform can expose to an assistant.
-2. Give every risky action a clear screen that shows what will happen, with a way to cancel.
-3. Keep your screens readable: real labels, clear states and accessible controls help people and agents.
-4. Invest in the screens where people explore and compare. I expect those to matter longer.
+1. The five actions people come to the app for, and which of them the platform can expose to an assistant.
+2. A clear screen for every risky action, showing what will happen, with a way to cancel.
+3. Readable screens: real labels, clear states and accessible controls help people and agents.
+4. The screens where people explore and compare. I expect those to matter longer.
 
 <div style="margin:2rem 0;padding:1rem 1.25rem;border:2px solid rgb(var(--color-accent));border-radius:14px;background:rgba(var(--color-accent),0.12)">
 <p style="margin:0 0 0.4em;font-size:0.75em;font-weight:700;letter-spacing:0.12em;color:rgb(var(--color-accent))">THE TAKEAWAY</p>
